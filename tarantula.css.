@@ -1,0 +1,8 @@
+/* GameSir Tarantula Pro - Grey Camo */
+
+.edit {
+    filter: grayscale(0.72)
+            contrast(1.18)
+            brightness(0.92)
+            drop-shadow(0 0 5px rgba(0, 170, 255, 0.45));
+}
